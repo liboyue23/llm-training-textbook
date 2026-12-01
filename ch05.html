@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<article class="page" lang="zh-Hans"><p class="site-brand"><a href="index.html">大模型训练技术教材</a></p><nav class="chapter-nav" aria-label="章节翻页"><a href="ch04.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch06.html">下一章</a></nav><p class="part-kicker">第二部：装得下、切得对、跑得稳</p><section id="ch5" class="sec sec-3"><h3 class="sec-title">第5章 这张卡够不够</h3><p class="prose">这一章先把判断立住。第一性原理：选卡不是先比纸面 TFLOPS，而是先过五条约束：容量、带宽、对应精度下的矩阵算力、互连、软件栈。主要矛盾：同一张卡能推理，不等于能微调。推理主要装权重和 KV cache；训练还要装梯度、优化器和激活。</p><figure class="textbook-fig">
+<article class="page" lang="zh-Hans"><p class="site-brand"><a href="index.html">大模型训练技术教材</a></p><nav class="chapter-nav" aria-label="章节翻页"><a href="ch04.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch06.html">下一章</a></nav><p class="part-kicker">第二部：装得下、切得对、跑得稳</p><section id="ch5" class="sec sec-3"><h3 class="sec-title">第5章 这张卡够不够</h3><p class="lead-open">这一章先把判断立住。</p><p class="judgment"><strong class="judgment-label">第一性原理</strong><strong>选卡不是先比纸面 TFLOPS，而是先过五条约束：容量、带宽、对应精度下的矩阵算力、互连、软件栈。</strong></p><p class="judgment"><strong class="judgment-label">主要矛盾</strong><strong>同一张卡能推理，不等于能微调。</strong> 推理主要装权重和 KV cache；训练还要装梯度、优化器和激活。</p><figure class="textbook-fig">
 <img src="figures/fig-five.png" alt="选卡先过这五条，不先比纸面峰值。" width="1280" height="720">
 <figcaption>选卡先过这五条，不先比纸面峰值。</figcaption>
 </figure><figure class="textbook-fig">
 <img src="figures/fig-two-accounts.png" alt="能推理，不等于能微调。" width="1280" height="720">
 <figcaption>能推理，不等于能微调。</figcaption>
-</figure><p class="prose">容量先看四本账装不装得下。带宽决定显存和计算之间依靠谁等谁。精度要看这张卡在 BF16 或 FP8 下是不是真有对应的矩阵单元，不要拿另一档精度的峰值来套。互连决定多卡能不能把张量并行放进去：同节点里的宽通道和跨节点的网络，不是同一个数量级。软件栈要能跑你选的精度、切分和框架。两笔账要分开看：评测选卡用推理账就够，不要用训练账去套。</p><p class="prose">下一章的问题是：这张卡装不下时，先切什么。</p></section><nav class="chapter-nav bottom" aria-label="章节翻页"><a href="ch04.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch06.html">下一章</a></nav><button type="button" class="backtop" id="backtop">回到顶部</button></article>
+</figure><p class="prose">容量先看四本账装不装得下。带宽决定显存和计算之间依靠谁等谁。精度要看这张卡在 BF16 或 FP8 下是不是真有对应的矩阵单元，不要拿另一档精度的峰值来套。</p><p class="prose">互连决定多卡能不能把张量并行放进去：同节点里的宽通道和跨节点的网络，不是同一个数量级。软件栈要能跑你选的精度、切分和框架。</p><p class="prose">两笔账要分开看：评测选卡用推理账就够，不要用训练账去套。</p><p class="prose">下一章的问题是：这张卡装不下时，先切什么。</p></section><nav class="chapter-nav bottom" aria-label="章节翻页"><a href="ch04.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch06.html">下一章</a></nav><button type="button" class="backtop" id="backtop">回到顶部</button></article>
 <p class="site-foot">静态网页版，供离线阅读与自行发布。正文中的显存、通信、算力账和评测波动数字，凡未标明出处的均为教学估算，不是某张卡或某次评测的实测。这不是阿里云或百炼的官方教材。</p>
 <script>
 (function () {

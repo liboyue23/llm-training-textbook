@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<article class="page" lang="zh-Hans"><p class="site-brand"><a href="index.html">大模型训练技术教材</a></p><nav class="chapter-nav" aria-label="章节翻页"><a href="ch14.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch16.html">下一章</a></nav><p class="part-kicker">第五部：过了没有，跑在谁身上</p><section id="ch15" class="sec sec-3"><h3 class="sec-title">第15章 过了没有</h3><p class="prose">这一章先把判断立住。第一性原理：过了没有，要看你要过的那个任务，而不是公开榜或验证集 loss。主要矛盾：榜上的分可以涨，要过的任务可以几乎不动；样本很少时，几个百分点的涨幅还常常在噪声里。</p><figure class="textbook-fig">
+<article class="page" lang="zh-Hans"><p class="site-brand"><a href="index.html">大模型训练技术教材</a></p><nav class="chapter-nav" aria-label="章节翻页"><a href="ch14.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch16.html">下一章</a></nav><p class="part-kicker">第五部：过了没有，跑在谁身上</p><section id="ch15" class="sec sec-3"><h3 class="sec-title">第15章 过了没有</h3><p class="lead-open">这一章先把判断立住。</p><p class="judgment"><strong class="judgment-label">第一性原理</strong><strong>过了没有，要看你要过的那个任务，而不是公开榜或验证集 loss。</strong></p><p class="judgment"><strong class="judgment-label">主要矛盾</strong><strong>榜上的分可以涨，要过的任务可以几乎不动；样本很少时，几个百分点的涨幅还常常在噪声里。</strong></p><figure class="textbook-fig">
 <img src="figures/fig-eval.png" alt="榜上的分，代替不了要过的那件事。" width="1280" height="720">
 <figcaption>榜上的分，代替不了要过的那件事。</figcaption>
 </figure><figure class="textbook-fig">
 <img src="figures/fig-var.png" alt="样本少时，涨幅先当噪声。n=20 与 n=200 的波动是教学估算，不是某次评测的实测。" width="1280" height="720">
 <figcaption>样本少时，涨幅先当噪声。n=20 与 n=200 的波动是教学估算，不是某次评测的实测。</figcaption>
-</figure><p class="prose">教学估算：二项分布下，20 题、通过率 0.8 时，标准误差约 ±9 个百分点；200 题约 ±3 个百分点。在 20 题上看到 5 个百分点的跳升，往往还是噪声。评测集要在训练前建好，并且要双向去污染：训练数据里不要泄进题目，新增的训练集也要再对一遍评测。合成数据很容易把老师背过的题带进来。</p><p class="prose">评测还要包括你害怕出现的那些事：讨好、拒绝漂移、无限变长。第11章的 GPT-4o 回滚，就是因为量化指标看起来还可以，专门的讨好测试缺位，定性意见又没能拦下发布。人工读真实轨迹，应该有权不发。加 LoRA rank、加 epoch，解不了评错对象。</p><p class="prose">下一章才把选型放回来：对象已经看清，训练要跑在谁的栈上，开训前要核对什么。</p></section><nav class="chapter-nav bottom" aria-label="章节翻页"><a href="ch14.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch16.html">下一章</a></nav><button type="button" class="backtop" id="backtop">回到顶部</button></article>
+</figure><p class="note">教学估算：二项分布下，20 题、通过率 0.8 时，标准误差约 ±9 个百分点；200 题约 ±3 个百分点。在 20 题上看到 5 个百分点的跳升，往往还是噪声。</p><p class="prose">评测集要在训练前建好，并且要双向去污染：训练数据里不要泄进题目，新增的训练集也要再对一遍评测。合成数据很容易把老师背过的题带进来。</p><p class="prose">评测还要包括你害怕出现的那些事：讨好、拒绝漂移、无限变长。第11章的 GPT-4o 回滚，就是因为量化指标看起来还可以，专门的讨好测试缺位，定性意见又没能拦下发布。</p><p class="prose">人工读真实轨迹，应该有权不发。加 LoRA rank、加 epoch，解不了评错对象。</p><p class="prose">下一章才把选型放回来：对象已经看清，训练要跑在谁的栈上，开训前要核对什么。</p></section><nav class="chapter-nav bottom" aria-label="章节翻页"><a href="ch14.html">上一章</a><a class="nav-toc" href="index.html">目录</a><a href="ch16.html">下一章</a></nav><button type="button" class="backtop" id="backtop">回到顶部</button></article>
 <p class="site-foot">静态网页版，供离线阅读与自行发布。正文中的显存、通信、算力账和评测波动数字，凡未标明出处的均为教学估算，不是某张卡或某次评测的实测。这不是阿里云或百炼的官方教材。</p>
 <script>
 (function () {

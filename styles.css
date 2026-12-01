@@ -109,9 +109,38 @@ body {
   font-size: 1.1rem;
 }
 .prose {
-  margin: 0 0 1.05rem;
+  margin: 0 0 1.3rem;
   text-align: justify;
   hanging-punctuation: allow-end;
+}
+.lead-open {
+  margin: 0 0 1.05rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+.judgment {
+  margin: 0 0 1.2rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  text-align: start;
+}
+.judgment-label {
+  font-weight: 700;
+  margin-right: 0.55em;
+}
+.judgment strong {
+  font-weight: 700;
+}
+.note {
+  margin: 0 0 1.25rem;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.prose + .textbook-fig,
+.judgment + .textbook-fig,
+.lead-open + .textbook-fig {
+  margin-top: 1.65rem;
 }
 .prose code, .callout code {
   font-family: var(--mono);
@@ -223,7 +252,7 @@ table.contrast tbody tr:nth-child(even) td { background: rgba(239, 230, 216, 0.3
 
 
 .page figure.textbook-fig {
-  margin: 0 0 1.5rem;
+  margin: 1.35rem 0 1.85rem;
   padding: 0;
 }
 .page figure.textbook-fig img {
@@ -235,9 +264,9 @@ table.contrast tbody tr:nth-child(even) td { background: rgba(239, 230, 216, 0.3
   border-radius: 8px;
 }
 .page figure.textbook-fig figcaption {
-  margin: 0.55rem 0.2rem 0;
+  margin: 0.7rem 0.2rem 0;
   font-size: 0.92rem;
-  line-height: 1.55;
+  line-height: 1.65;
   color: var(--muted, #5c5348);
 }
 
